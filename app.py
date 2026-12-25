@@ -1,1 +1,1 @@
-print("Welcome to AWS DevOps")
+print("Welcome to AWS cloud")
